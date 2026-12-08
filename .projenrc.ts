@@ -43,22 +43,7 @@ const project = new Project({
     config: {
       // The package is the repository root, so these would otherwise demand a
       // release for changes that never reach the tarball.
-      ignorePatterns: [
-        '.projenrc.ts',
-        'AGENTS.md',
-        'CODEOWNERS',
-        'beachball.config.cjs',
-        'dagger.lock',
-        'dagger.toml',
-        'eslint.config.js',
-        'lint-staged.config.js',
-        'pnpm-lock.yaml',
-        'pnpm-workspace.yaml',
-        'prettier.config.js',
-        'renovate.json5',
-        'scripts/**',
-        'tsconfig.json',
-      ],
+      ignorePatterns: ['AGENTS.md', 'scripts/**'],
     },
   },
   claude: {
@@ -79,17 +64,7 @@ const project = new Project({
   lintStaged: {},
   lintSynthesized: {},
   npmIgnore: {
-    ignorePatterns: [
-      '/*.config.*',
-      '/*.json5',
-      '/*.yaml',
-      '/AGENTS.md',
-      '/CODEOWNERS',
-      '/change/',
-      '/dagger.lock',
-      '/dagger.toml',
-      '/scripts/',
-    ],
+    ignorePatterns: ['/AGENTS.md', '/scripts/'],
   },
   pnpmWorkspace: {
     minimumReleaseAgeExclude: ['@langri-sha/*', ...Project.presetPackages],

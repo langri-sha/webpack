@@ -207,8 +207,8 @@ importers:
         specifier: 5.4.3
         version: 5.4.3
       webpack-dev-server:
-        specifier: 6.4.0
-        version: 6.4.0(supports-color@8.1.1)(webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0))
+        specifier: 6.4.1
+        version: 6.4.1(supports-color@8.1.1)(webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0))
       webpack-subresource-integrity:
         specifier: 5.1.0
         version: 5.1.0(html-webpack-plugin@5.6.8(webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)))(webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0))
@@ -3518,8 +3518,8 @@ packages:
       webpack:
         optional: true
 
-  webpack-dev-server@6.4.0:
-    resolution: {integrity: sha512-UEaFXSrSUEhWuAxYGTKOQmnuKaZzqP1VHGd7ke7gO2XRdu6CVcl1CxWyGom/E70GCwtNuEOtPkMaAjiTx9wRnw==}
+  webpack-dev-server@6.4.1:
+    resolution: {integrity: sha512-cycVsA9I8ngkyA53HP3kM9oHnOP6XCxkiiNHNI59IMqfrHjM8Y6FC+8n74fXAeC4uErs5+aZetho7Ii+6MBYvQ==}
     engines: {node: '>= 22.15.0'}
     hasBin: true
     peerDependencies:
@@ -7219,7 +7219,7 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  webpack-dev-server@6.4.0(supports-color@8.1.1)(webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)):
+  webpack-dev-server@6.4.1(supports-color@8.1.1)(webpack@5.113.0(clean-css@5.3.3)(html-minifier-terser@6.1.0)):
     dependencies:
       '@types/connect-history-api-fallback': 1.5.4
       '@types/express': 5.0.6

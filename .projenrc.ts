@@ -35,7 +35,7 @@ const project = new Project({
       '@langri-sha/projen-project@*',
       '@langri-sha/tsconfig@3.0.0',
       '@types/node@24.19.5',
-      'webpack@5.113.0',
+      'webpack@5.114.0',
     ],
     peerDeps: ['@babel/register@^8.0.0', 'webpack@^5.0.0'],
   },

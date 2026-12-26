@@ -14,7 +14,7 @@ const project = new Project({
     keywords: ['babel', 'monorepo', 'webpack'],
     license: 'MIT',
     licensed: true,
-    minNodeVersion: '24.22.1',
+    minNodeVersion: '26.15.0',
     peerDependencyOptions: {
       pinnedDevDependency: false,
     },
@@ -34,7 +34,7 @@ const project = new Project({
     devDeps: [
       '@langri-sha/projen-project@*',
       '@langri-sha/tsconfig@3.0.0',
-      '@types/node@24.19.5',
+      '@types/node@26.6.12',
       'webpack@5.114.2',
     ],
     peerDeps: ['@babel/register@^8.0.0', 'webpack@^5.0.0'],

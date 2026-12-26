@@ -1,0 +1,7 @@
+{
+  "type": "none",
+  "comment": "Move to Node.js 26",
+  "packageName": "@langri-sha/webpack",
+  "email": "filip.dupanovic@gmail.com",
+  "dependentChangeType": "none"
+}

@@ -60,7 +60,7 @@
     "projen": "0.104.1",
     "skills": "1.12.2",
     "typescript": "6.0.3",
-    "webpack": "5.114.4"
+    "webpack": "5.114.5"
   },
   "peerDependencies": {
     "@babel/register": "^8.0.0",
